@@ -33,7 +33,7 @@
 **[JEST](https://play.google.com/store/apps/details?id=kr.codebee.jest)** — 축구 포지션을 정해주는 앱
 <sub>매번 같은 아이가 같은 자리에 서지 않도록. · Android · Google Play</sub>
 
-**[MeXEL](https://github.com/code-ssu/MeXEL)** — 엑셀 파일을 하나로 합치는 프로그램
+**[MeXEL](https://github.com/codebee-kr/MeXEL)** — 엑셀 파일을 하나로 합치는 프로그램
 <sub>반복 작업을 없애려고 만들었습니다. · Python · Windows</sub>
 
 <br>
@@ -42,16 +42,16 @@
 
 교실에서 바로 쓰려고 만든 것들입니다.
 
-**[j-padlet](https://github.com/code-ssu/j-padlet)** — 제주교육용 패들렛
+**[j-padlet](https://github.com/codebee-kr/j-padlet)** — 제주교육용 패들렛
 <sub>TypeScript</sub>
 
-**[JEJUAI_V2](https://github.com/code-ssu/JEJUAI_V2)** — 제주교육 AI 플랫폼
+**[JEJUAI_V2](https://github.com/codebee-kr/JEJUAI_V2)** — 제주교육 AI 플랫폼
 <sub>TypeScript</sub>
 
-**[classapp_election](https://github.com/code-ssu/classapp_election)** — 학급 디지털 선거 앱
+**[classapp_election](https://github.com/codebee-kr/classapp_election)** — 학급 디지털 선거 앱
 <sub>Dart · Flutter</sub>
 
-**[BoggleBoggle](https://github.com/code-ssu/BoggleBoggle)** — 문해력 향상 웹앱
+**[BoggleBoggle](https://github.com/codebee-kr/BoggleBoggle)** — 문해력 향상 웹앱
 <sub>Web</sub>
 
 <br>
@@ -60,7 +60,7 @@
 
 만들면서 배우는 작은 것들.
 
-[visualwoofer](https://github.com/code-ssu/visualwoofer) · [pickmeup](https://github.com/code-ssu/pickmeup) · [jest25](https://github.com/code-ssu/jest25) · [CSS_Drawing](https://github.com/code-ssu/CSS_Drawing)
+[visualwoofer](https://github.com/codebee-kr/visualwoofer) · [pickmeup](https://github.com/codebee-kr/pickmeup) · [jest25](https://github.com/codebee-kr/jest25) · [CSS_Drawing](https://github.com/codebee-kr/CSS_Drawing)
 
 <br>
 

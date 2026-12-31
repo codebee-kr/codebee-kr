@@ -1,11 +1,10 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img src="./assets/header-light.svg" alt="CodeBee — 교실에서 실제로 쓰이는 것을 만듭니다" width="100%">
+  <img src="./assets/header-light.svg" alt="CodeBee — 세상에 필요한 것을 코드에서 찾습니다" width="100%">
 </picture>
 
 <br>
 
-**세상에 필요한 것을 코드에서 찾습니다.**<br>
 제주에서 교육용 앱과 게임, 로봇을 만듭니다.
 
 **[codebee.kr](https://codebee.kr)** 에서 모두 볼 수 있습니다.
